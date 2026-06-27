@@ -203,11 +203,21 @@ See the [LICENSE](LICENSE) file for details.
 
 <p align="center">
   Built with ❤️ by
-  <a href="https://github.com/basavarajpatil660"><b>Basavaraj Patil</b></a>
-  <br/>
-  🇮🇳 Hubballi, Karnataka, India
+  <a href="https://github.com/basavarajpatil660"><b>@basavarajpatil660</b></a>
 </p>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=basavarajpatil660&show_icons=true&theme=tokyonight&hide_border=true"/>
-</p>
+---
+
+## 🔐 Environment Variables
+
+All secrets are managed via GitHub Secrets and environment variables. Never commit real credentials to this repository.
+
+| Variable | Description | Example |
+|----------|-------------|---------|
+| `SUPABASE_URL` | Your Supabase project URL | `YOUR_SUPABASE_URL_HERE` |
+| `SUPABASE_ANON_KEY` | Your Supabase anonymous/public key | `YOUR_SUPABASE_ANON_KEY_HERE` |
+
+> 📍 You can find these values at: **Supabase Dashboard → Project Settings → API**
+>
+> In `lib/main.dart`, replace the placeholder values with your own credentials.
+> For CI/CD, store these as GitHub Secrets and reference them in your workflow files.
